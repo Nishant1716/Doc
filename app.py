@@ -73,7 +73,7 @@ def init_db():
             id INTEGER PRIMARY KEY DEFAULT 1,
             username TEXT NOT NULL,
             password TEXT NOT NULL,
-            clinic_name TEXT DEFAULT 'City Clinic',
+            clinic_name TEXT DEFAULT 'Dr Sunil Jain Clinic',
             current_queue_number INTEGER DEFAULT 0
         )
     ''')
@@ -784,7 +784,7 @@ HTML_TEMPLATE = '''
     <div class="container">
         <div class="header">
             <div class="logo">
-                <h1>🏥 City Clinic</h1>
+                <h1>🏥 Dr Sunil Jain Clinic</h1>
                 <p>Simple & Fast Appointment System</p>
             </div>
             <button class="admin-btn" onclick="openAdminLogin()">👨‍⚕️ Doctor Login</button>
